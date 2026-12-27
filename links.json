@@ -28,5 +28,10 @@
     "name": "Fantasy Cycling Auction",
     "url": "https://fantasy-cycling-production.up.railway.app",
     "emoji": "🚴‍♂️"
+  },
+  {
+    "name": "Travel Stories",
+    "url": "https://travel-stories-one.vercel.app/rejestracja",
+    "emoji": "🗺️"
   }
 ]
