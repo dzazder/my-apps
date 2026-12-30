@@ -33,5 +33,10 @@
     "name": "Travel Stories",
     "url": "https://travel-stories-one.vercel.app/rejestracja",
     "emoji": "🗺️"
+  },
+  {
+    "name": "Credit Dashboard",
+    "url": "https://credit-dashboard-sigma.vercel.app",
+    "emoji": "🏦"
   }
 ]
